@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">FowlFarm</string>
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_flock">Flock</string>
+    <string name="nav_breeding">Breeding</string>
+    <string name="nav_coops_health">Care</string>
+    <string name="nav_ledger">Ledger</string>
+    <string name="cd_farm_hero">Heritage gamefowl farm banner</string>
+    <string name="cd_empty_flock">Illustration of wooden roost and brass leg band</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_bird">Register new bird</string>
+    <string name="cd_add_coop">Add coop or pen</string>
+    <string name="cd_add_breeding">New breeding pair</string>
+    <string name="cd_add_health_log">Log health or conditioning</string>
+    <string name="cd_add_transaction">Log income or expense</string>
+    <string name="cd_bird_photo">Bird photograph</string>
+    <string name="empty_flock_title">Your Farm Registry Is Empty</string>
+    <string name="empty_flock_subtitle">Register your first broodcock, broodhen, or youngstock with leg band, bloodline, and pen assignment.</string>
+    <string name="empty_coops_title">No Coops or Yards Yet</string>
+    <string name="empty_coops_subtitle">Set up breeding pens, fly pens, or conditioning stalls to track capacity and sanitation.</string>
+    <string name="empty_breeding_title">No Breeding Clutches Logged</string>
+    <string name="empty_breeding_subtitle">Pair a sire and dam to track egg sets, fertility, and the 21-day hatch countdown.</string>
+    <string name="empty_health_title">No Care or Conditioning Logs</string>
+    <string name="empty_health_subtitle">Record vaccinations, deworming, weights, and conditioning sessions with due-date reminders.</string>
+    <string name="empty_ledger_title">No Ledger Entries Yet</string>
+    <string name="empty_ledger_subtitle">Track feed, supplements, equipment costs, and bird or hatching egg sales.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "FowlFarm",
+  "description": "Offline-first Gamefowl Farm Manager with Room v3 database migrations for flock lineage, breeding clutches, coop management, health conditioning logs, and farm ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
